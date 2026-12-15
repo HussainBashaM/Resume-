@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hussain Basha - Resume</title>
+
+<style>
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8eef5;
+    color: #333;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+.resume {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border: 2px solid #28577c;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eaf5fc;
+    padding: 25px;
+    border-bottom: 4px solid #28577c;
+    margin-bottom: 25px;
+}
+
+.header-info {
+    flex: 1;
+}
+
+.header h1 {
+    font-size: 29px;
+    color: #163e64;
+    margin-bottom: 5px;
+}
+
+.header h3 {
+    font-size: 15px;
+    color: #28577c;
+    margin-bottom: 12px;
+}
+
+.header p {
+    font-size: 13px;
+    margin: 4px 0;
+}
+
+/* CIRCULAR PROFILE PHOTO */
+
+.profile {
+    width: 140px;
+    height: 140px;
+    margin-left: 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid white;
+    outline: 3px solid #28577c;
+    flex-shrink: 0;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* RESUME SECTIONS */
+
+section {
+    margin-bottom: 23px;
+}
+
+section h2 {
+    background: #28577c;
+    color: white;
+    font-size: 17px;
+    padding: 8px 15px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+section p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    text-align: justify;
+}
+
+/* EDUCATION AND PROJECTS */
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item h3 {
+    font-size: 15px;
+    color: #163e64;
+}
+
+.item p {
+    margin-bottom: 2px;
+}
+
+/* SKILLS AND LISTS */
+
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* DECLARATION */
+
+.signature {
+    margin-top: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .resume {
+        padding: 18px;
+    }
+
+    .header {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .header h3 {
+        font-size: 12px;
+    }
+
+    .header p {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    .profile {
+        width: 90px;
+        height: 90px;
+        margin-left: 5px;
+    }
+
+    section h2 {
+        font-size: 15px;
+    }
+}
+
+/* PRINT SETTINGS */
+
+@media print {
+
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .resume {
+        box-shadow: none;
+        border: none;
+        max-width: 100%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="header-info">
+
+            <h1>HUSSAIN BASHA MULLA</h1>
+
+            <h3>
+                B.Tech - Computer Science
+                (Artificial Intelligence)
+            </h3>
+
+            <p>📞 +91 9701066071</p>
+            <p>✉ 24am1a3132@svrec.ac.in</p>
+            <p>📍 Madduru, Panyam, Nandyal</p>
+
+        </div>
+
+        <!-- PROFILE PHOTO -->
+
+        <div class="profile">
+            <img src="profile.jpg" alt="Profile Photo">
+        </div>
+
+    </header>
+
+
+    <!-- CAREER OBJECTIVE -->
+
+    <section>
+
+        <h2>CAREER OBJECTIVE</h2>
+
+        <p>
+            Motivated student seeking to apply technical knowledge,
+            develop professional skills, and contribute to
+            organizational growth. Interested in learning new
+            technologies and working on real-world projects.
+        </p>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section>
+
+        <h2>EDUCATION</h2>
+
+        <div class="item">
+
+            <h3>
+                B.Tech - Computer Science
+                (Artificial Intelligence)
+            </h3>
+
+            <p>SVR Engineering College</p>
+            <p>2024 - 2028</p>
+            <p>CGPA: 6.9</p>
+
+        </div>
+
+        <div class="item">
+
+            <h3>Intermediate</h3>
+
+            <p>National Junior College</p>
+            <p>2022 - 2024</p>
+            <p>Percentage: 70%</p>
+
+        </div>
+
+        <div class="item">
+
+            <h3>SSC</h3>
+
+            <p>ZP High School</p>
+            <p>2021 - 2022</p>
+            <p>Percentage: 65%</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section>
+
+        <h2>TECHNICAL SKILLS</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>MS Excel</li>
+        </ul>
+
+    </section>
+
+
+    <!-- SOFT SKILLS -->
+
+    <section>
+
+        <h2>SOFT SKILLS</h2>
+
+        <ul>
+            <li>Communication Skills</li>
+            <li>Teamwork</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+        </ul>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section>
+
+        <h2>PROJECTS</h2>
+
+        <div class="item">
+
+            <h3>Student Management System</h3>
+
+            <p>
+                Technologies: HTML, CSS, JavaScript.
+            </p>
+
+        </div>
+
+        <div class="item">
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                Designed a personal website to showcase
+                technical skills and projects.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATIONS -->
+
+    <section>
+
+        <h2>CERTIFICATIONS</h2>
+
+        <ul>
+            <li>Python Programming</li>
+            <li>Web Development</li>
+        </ul>
+
+    </section>
+
+
+    <!-- PERSONAL DETAILS -->
+
+    <section>
+
+        <h2>PERSONAL DETAILS</h2>
+
+        <p><strong>Date of Birth:</strong> 21/07/2007</p>
+
+        <p>
+            <strong>Languages:</strong>
+            Telugu, English, Hindi
+        </p>
+
+        <p>
+            <strong>Hobbies:</strong>
+            Reading, Coding, Cricket
+        </p>
+
+    </section>
+
+
+    <!-- DECLARATION -->
+
+    <section>
+
+        <h2>DECLARATION</h2>
+
+        <p>
+            I hereby declare that the information provided above
+            is true and correct to the best of my knowledge.
+        </p>
+
+        <div class="signature">
+
+            <p><strong>Place:</strong> Nandyal</p>
+
+            <p>
+                <strong>Signature:</strong>
+                Hussain Basha Mulla
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>
